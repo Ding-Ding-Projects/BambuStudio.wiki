@@ -1,67 +1,43 @@
 # Windows MD3 rewrite
 
-The fork's primary deliverable is the native C++ Bambu Studio application for Windows with a
-Material Design 3 visual system. The browser preview is supporting documentation, not the shipped
-desktop application.
+The fork's primary deliverable is native C++ Bambu Studio for Windows with Material Design 3 roles
+and interactions. `ui-md3` remains a design reference; it is not shipped-app evidence.
 
-## Included work
+## Verified local native build — 2026-07-20
 
-- Semantic light and dark color tokens across native application chrome and custom controls.
-- Roboto Regular, Medium, and Bold bundled with the Windows payload and registered privately at
-  runtime.
-- Material styling for the Home, Filament Manager, and Device webviews.
-- A native per-user NSIS installer generated from the same payload that passes the Windows build.
+- Branch: [`codex/build-and-test-lowlevel-mcp`](https://github.com/Ding-Ding-Projects/BambuStudio/tree/codex/build-and-test-lowlevel-mcp)
+- Source commit: [`3b00dc6aa`](https://github.com/Ding-Ding-Projects/BambuStudio/commit/3b00dc6aaa2da82e724e4d4d44281813e1071787)
+- Renderer prerequisite: [`b4561feaa`](https://github.com/Ding-Ding-Projects/BambuStudio/commit/b4561feaa821d159ac54ef9bb166dff85f4239ae), cherry-picked as `9c4991c26`.
+- Release GUI and `install` succeeded locally. Installed `BambuStudio.dll` matched the Release output SHA-256 `E2A9D5F65183B7B86A9698C1E83B938553070B4D56C97AE69B047BED569A13B6`.
+- Focused CTest: `language_mode_tests`, `project_history_tests`, and `deterministic_bbs_3mf_tests` — 3/3 passed.
+- DeviceWeb production lock now pins `js-yaml` 4.3.0; local `pnpm audit --audit-level high` reported no known vulnerabilities.
 
-## Install and verify
+## Real installed-app screenshot gallery
 
-1. Open the [latest release](https://github.com/codingmachineedge/BambuStudio/releases/latest).
-2. Download `BambuStudioMD3-Setup.exe` and `BambuStudioMD3-Setup.exe.sha256`.
-3. In PowerShell, run:
+These are visually reviewed full-display compositor captures of the installed native executable.
 
-   ```powershell
-   Get-FileHash .\BambuStudioMD3-Setup.exe -Algorithm SHA256
-   ```
+| Home | Filament Manager |
+| --- | --- |
+| ![Native Home](https://raw.githubusercontent.com/Ding-Ding-Projects/BambuStudio/codex/build-and-test-lowlevel-mcp/docs/readme-assets/native-material-home-light-en.png) | ![Native Filament Manager](https://raw.githubusercontent.com/Ding-Ding-Projects/BambuStudio/codex/build-and-test-lowlevel-mcp/docs/readme-assets/native-material-filament-manager-light-en.png) |
 
-4. Compare the result with the checksum file before running the installer.
+| Device official plug-in boundary | App-local Git Version History |
+| --- | --- |
+| ![Native Device gate](https://raw.githubusercontent.com/Ding-Ding-Projects/BambuStudio/codex/build-and-test-lowlevel-mcp/docs/readme-assets/native-material-device-plugin-gate-light-en.png) | ![Native Version History](https://raw.githubusercontent.com/Ding-Ding-Projects/BambuStudio/codex/build-and-test-lowlevel-mcp/docs/readme-assets/native-material-project-history-light-en.png) |
 
-The installer is currently unsigned and installs only for the current user under
-`%LOCALAPPDATA%\Programs\Bambu Studio MD3`. It accepts only an empty or ownership-marked target,
-rejects source/destination reparse points, and removes explicit product-owned paths without recursive
-directory deletion. Locked files keep the uninstall entry available for retry, and recovery metadata
-is created before extraction so a partial install remains removable.
+The Version History capture shows two local Git snapshots after Save As. No network plug-in was
+installed and no restore/destructive operation was performed.
 
-## Release behavior
+## CI, release, and coverage boundary
 
-Each commit-bearing push and manual dispatch builds Windows, validates the installer archive, uploads
-the portable and installer artifacts, and creates one uniquely tagged, non-draft GitHub Release. Only
-a release for the current `master` tip is marked latest; superseded and non-default builds stay
-non-latest. Linux and macOS builds are intentionally outside this fork's active release workflow.
+- Earlier run [29802840504](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/29802840504) failed before C++ tests because DeviceWeb audit found the high `js-yaml` advisory.
+- Repair run: [29806330072](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/29806330072). Its final status is required before claiming hosted CI success.
+- No installer/SBOM/checksum/release/attestation artifact is claimed from this validation. Authenticode is not configured.
+- The focused gate is **not** full-suite coverage: aggregate `libslic3r_tests` has current API-drift compile failures and `libnest2d_tests` has known baseline runtime failures. Both are deliberately waived while maintained tests gate the branch.
 
-Upstream Homebrew and WinGet publication jobs are disabled for this fork. Authenticode signing is
-planned but is not represented as complete.
+## Handoff and deferred items
 
-## Current verified release
+Project history uses a private app-local Git repository, never a `.git` next to the project and never the source repository. Shutdown is admission-only: accepted jobs drain, including bounded external-lock waits, before the worker joins.
 
-- Tag: [`md3-windows-v02.08.01.55-r6.1`](https://github.com/codingmachineedge/BambuStudio/releases/tag/md3-windows-v02.08.01.55-r6.1)
-- Commit: [`1f1ecb960`](https://github.com/codingmachineedge/BambuStudio/commit/1f1ecb960a19aaba18b619210ddca63629198a70)
-- Windows workflow: [run 29671557311](https://github.com/codingmachineedge/BambuStudio/actions/runs/29671557311), successful
-- Installer SHA-256: `c66137776687585240e757ac33baa61d3693737c5aac73c145bf2d08d783a89d`
-- Archive validation: 6,742 NSIS entries, no errors
+Still deferred: repair/re-enable aggregate and libnest2d coverage, complete dark/Cantonese native smoke and human copy review, add history retention/pruning, and obtain successful hosted release-artifact evidence.
 
-Both stable latest-download URLs return successfully, and GitHub reports this tag as the latest
-release. The executable remains unsigned.
-
-## Language status
-
-The native application retains its existing persisted locale selector, but the shared baseline of
-English, playful Hong Kong Cantonese, and bilingual modes is not complete. Existing `zh_TW` is formal
-written Chinese, not Cantonese, and will not be relabeled. Dedicated `yue_HK` resources, bilingual
-progressive disclosure, embedded-web coverage, CJK font checks, and human review of safety-critical
-copy remain required. The Pages/browser prototype is currently English-only.
-
-## More detail
-
-- [Windows feature documentation](https://github.com/codingmachineedge/BambuStudio/blob/master/docs/features/windows/md3-native-ui.md)
-- [Installer and release documentation](https://github.com/codingmachineedge/BambuStudio/blob/master/docs/features/releases/windows-native-installer.md)
-- [Roadmap](https://github.com/codingmachineedge/BambuStudio/blob/master/ROADMAP.md)
-- [Handoff](https://github.com/codingmachineedge/BambuStudio/blob/master/HANDOFF.md)
+See [README](https://github.com/Ding-Ding-Projects/BambuStudio/blob/codex/build-and-test-lowlevel-mcp/README.md), [ROADMAP](https://github.com/Ding-Ding-Projects/BambuStudio/blob/codex/build-and-test-lowlevel-mcp/ROADMAP.md), and [HANDOFF](https://github.com/Ding-Ding-Projects/BambuStudio/blob/codex/build-and-test-lowlevel-mcp/HANDOFF.md).
