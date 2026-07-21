@@ -1,6 +1,7 @@
 # Bambu Studio MD3
 
-This fork carries the Material Design 3 rewrite of native Bambu Studio for Windows.
+This fork carries partial native Windows UI modernization informed by Material Design 3. It is not
+a completed or faithful MD3 rewrite.
 
 ## Current verification
 
@@ -10,7 +11,7 @@ branch [`codex/build-and-test-lowlevel-mcp`](https://github.com/Ding-Ding-Projec
 The repair CI run is [29806330072](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/29806330072);
 check its final result before treating this as a published release.
 
-- [Windows MD3 rewrite and evidence](Windows-MD3-Rewrite)
+- [Windows UI modernization evidence](Windows-MD3-Rewrite)
 - [Source repository](https://github.com/Ding-Ding-Projects/BambuStudio)
 - [Releases](https://github.com/Ding-Ding-Projects/BambuStudio/releases)
 - [In-repository documentation](https://github.com/Ding-Ding-Projects/BambuStudio/tree/master/docs)

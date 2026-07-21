@@ -1,7 +1,8 @@
-# Windows MD3 rewrite
+# Windows UI modernization evidence
 
-The fork's primary deliverable is native C++ Bambu Studio for Windows with Material Design 3 roles
-and interactions. `ui-md3` remains a design reference; it is not shipped-app evidence.
+The fork's primary deliverable is native C++ Bambu Studio for Windows with partial UI modernization
+informed by Material Design 3 roles and interactions. It is not a completed or faithful MD3 rewrite.
+`ui-md3` remains a design reference; it is not shipped-app evidence.
 
 ## Verified local native build — 2026-07-20
 
@@ -15,6 +16,7 @@ and interactions. `ui-md3` remains a design reference; it is not shipped-app evi
 ## Real installed-app screenshot gallery
 
 These are visually reviewed full-display compositor captures of the installed native executable.
+They are evidence of partial modernization, not proof of full Material Design 3 conformance.
 
 | Home | Filament Manager |
 | --- | --- |
