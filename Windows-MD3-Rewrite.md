@@ -1,8 +1,16 @@
 # Windows UI modernization evidence
 
+> **Historical snapshot (2026-07-20).** This page records validation evidence from before the
+> register-driven MD3 waves, the installer overhaul, and the green publish pipeline. For the
+> current program state see [[Home]], [[Design System|Design-System]], and [[Releases]]; the
+> in-repo [docs](https://github.com/Ding-Ding-Projects/BambuStudio/tree/master/docs),
+> [ROADMAP](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/ROADMAP.md), and
+> [HANDOFF](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/HANDOFF.md) are
+> canonical. The statements below describe the state at the snapshot date.
+
 The fork's primary deliverable is native C++ Bambu Studio for Windows with partial UI modernization
-informed by Material Design 3 roles and interactions. It is not a completed or faithful MD3 rewrite.
-`ui-md3` remains a design reference; it is not shipped-app evidence.
+informed by Material Design 3 roles and interactions. At the snapshot date it was not a completed
+or faithful MD3 rewrite. `ui-md3` remains a design reference; it is not shipped-app evidence.
 
 ## Verified local native build — 2026-07-20
 
