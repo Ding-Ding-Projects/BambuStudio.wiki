@@ -32,8 +32,11 @@ The in-repository docs are canonical; this wiki is a distilled overview. Start a
   shared widget kit, the `MD3Dialog` shell with the MessageDialog family and the raw-`wxMessageBox`
   sweep, the kit title bar, the Preferences NavRail with runtime density and accent-seed controls,
   the device camera HUD, temperature rows, print options, AMS reskin and farm card grid, the
-  Preview timeline transport bar, and the glyph-to-GL-texture bridge for the 3D toolbar and gizmo
-  rail.
+  Preview timeline transport bar, the G-code Preview color-scheme legend (per-filament value columns
+  aligned under their headers, and the change-times / cost summary lines spaced to the table's own
+  row rhythm), and the glyph-to-GL-texture bridge for the 3D toolbar and gizmo
+  rail. The legend anatomy is documented at
+  [G-code preview ▸ toolpath legend](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/features/gcode-preview/toolpath-legend.md).
 
 ## Installer overhaul and build-from-source
 
