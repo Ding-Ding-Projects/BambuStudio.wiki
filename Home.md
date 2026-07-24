@@ -73,6 +73,23 @@ selection to the app on first launch. Canonical:
 - App-local, Git-backed version history for `.3mf` projects (local to the device, never a `.git`
   beside the project, no retention policy yet).
 
+## Wave 2026-07-24: search everywhere, config profiles & backup, Ctrl+F palette
+
+- The complete screenshot matrix was re-captured from the current build, light **and** dark
+  ([index](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/screenshots/README.md)),
+  and two light-mode Preview defects found by that pass were fixed (legend text legibility,
+  narrow move-bar overlap).
+- Search bars now cover Version history, the print-host upload queue, and config profiles; the
+  Plater object search matches by filament colour (hex or name). Every search field carries the
+  full regex builder, now with a tabbed **Reference** mini-documentation and an OpenCode helper
+  ([doc](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/features/windows/regex-builder.md)).
+- **File > Config profiles & backup**: export the entire data directory (secrets included,
+  slide-to-confirm gated), import on another PC as a new profile, unlimited profiles with
+  one-click launch, per-profile local Git snapshot history
+  ([doc](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/features/workspace/config-profiles-backup.md)).
+- **Ctrl+F command palette** over every menu command, navigation target and quick setting
+  ([doc](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/features/windows/command-palette.md)).
+
 ## Releases
 
 Windows-only releases are published by the hosted pipeline as immutable, uniquely tagged GitHub
