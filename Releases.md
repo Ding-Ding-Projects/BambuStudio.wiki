@@ -1,5 +1,15 @@
 # Releases
 
+> **2026-07-24 pipeline repair:** the push trigger is now **branches-only** and the release job
+> refuses tag refs — a bare `push: {}` also matched the tags the release job itself created, which
+> produced an unbounded loop of mis-titled echo releases (since purged; tags preserved). The
+> Windows app build now runs under **Ninja + sccache** (`SLIC3R_MSVC_PDB=OFF` on CI) for
+> warm-cache speed, superseded same-branch builds are cancelled in progress, and installers ship a
+> hash-pinned **Mesa llvmpipe software-GL fallback** so the app launches on machines without
+> OpenGL 2.0 (see
+> [software-gl-fallback](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/features/windows/software-gl-fallback.md)).
+> Full details in [Discussion #2](https://github.com/Ding-Ding-Projects/BambuStudio/discussions/2).
+
 Canonical documentation:
 [Windows CI and release supply chain](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/features/releases/windows-release-supply-chain.md),
 the [releases category index](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/features/releases/README.md),
