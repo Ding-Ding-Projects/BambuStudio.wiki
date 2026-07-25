@@ -90,6 +90,19 @@ selection to the app on first launch. Canonical:
 - **Ctrl+F command palette** over every menu command, navigation target and quick setting
   ([doc](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/features/windows/command-palette.md)).
 
+## Roadmap execution wave (2026-07-24, evening)
+
+- MD3 dialog chrome (custom captions replacing native title bars on the owned dialogs) and an
+  M3 motion system (reduced-motion aware fades and snap-backs)
+  ([roadmap](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/ROADMAP.md)).
+- Preferences auto-history: every settings change commits `BambuStudio.conf` into an isolated
+  local Git repo, with a browser and safe restore
+  ([doc](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/features/workspace/preferences-history.md)).
+- AI printer watch: opt-in, localhost-only Ollama summaries of the live camera view with
+  failure diagnosis
+  ([doc](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/features/windows/ai-printer-watch.md)).
+- The MD3 parity register stands at 128 done / 3 justified deviations / 0 open.
+
 ## Releases
 
 Windows-only releases are published by the hosted pipeline as immutable, uniquely tagged GitHub
