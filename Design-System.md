@@ -6,6 +6,11 @@ structural-anatomy status is tracked in the
 [MD3 parity register](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/features/design-system/md3-parity-register.md).
 Where this page and those documents differ, the repo documents win.
 
+The same visual language now extends to the static Pages and interactive Home surfaces through the
+[generated visual showcase](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/features/design-system/generated-visual-showcase.md):
+eleven original WebP assets cover the hero, all nine feature cards, in-app project thumbnails, and
+social sharing without baking essential UI copy into raster images.
+
 ## One vendored source of truth
 
 The native application draws theme colors, typography, and layout metrics from a single vendored

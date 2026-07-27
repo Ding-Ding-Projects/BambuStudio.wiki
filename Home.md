@@ -14,6 +14,18 @@ The in-repository docs are canonical; this wiki is a distilled overview. Start a
 [ROADMAP](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/ROADMAP.md), and
 [HANDOFF](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/HANDOFF.md).
 
+## Interactive visual showcase (2026-07-27)
+
+The [GitHub Pages landing page](https://ding-ding-projects.github.io/BambuStudio/) and interactive
+browser app now share eleven original, web-optimized visuals: a cinematic printer hero, one
+purpose-built image for every app screen card, app Home artwork, recent-project thumbnails, and a
+social preview. Essential labels and actions remain live localized HTML; the images are responsive,
+lazy-loaded where appropriate, reduced-motion aware, and deployed as a sub-700-KiB WebP set.
+
+- [Launch the interactive app](https://ding-ding-projects.github.io/BambuStudio/app/)
+- [Visual showcase documentation](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/features/design-system/generated-visual-showcase.md)
+- [Showcase assets](https://github.com/Ding-Ding-Projects/BambuStudio/tree/master/ui-md3/assets/showcase)
+
 ## MD3 program state (2026-07-22)
 
 - The token and typography layer is complete: theme colors and fonts across essentially the whole
