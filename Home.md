@@ -78,6 +78,10 @@ selection to the app on first launch. Canonical:
 
 ## Native features added in this effort
 
+- A resizable, bounded **Smart home** dialog for Home Assistant media, lights, and safe printer
+  handover. Native clipping review caught and corrected 44-pixel-square text actions, with genuine
+  720×760 and 520×480 captures and explicit performance limits
+  ([[Smart Home and Home Assistant|Smart-Home]]).
 - A native OpenGL model preview for the MakerWorld "Download and Open" flow
   ([doc](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/features/model-preview/makerworld-opengl-preview.md)).
 - A dockable Prepare sidebar (left/right/top/bottom, live re-dock from Preferences)
