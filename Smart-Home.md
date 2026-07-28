@@ -33,8 +33,12 @@ active printers at 32 and report partial success without reflecting credential v
 - Saved speaker and light lists are capped at 32 active values. Persisted-list inspection is bounded
   to 256 segments, 64 KiB total, and 256 bytes per value.
 - Home Assistant work uses bounded executors rather than detached request threads. Volume changes
-  are debounced, repeated Connect actions coalesce, and light transactions are serialized and
-  cancellation-safe.
+  are debounced, repeated Connect actions coalesce, and Path B printer requests run in four-wide
+  waves. Even 32 unreachable printers therefore occupy at most eight 30-second timeout waves,
+  instead of roughly 16 minutes of serial waiting.
+- Light transactions are serialized and cancellation-safe. If cancellation arrives after a
+  recovery scene is created but before any light is flashed, the unused scene is deleted instead
+  of leaking in Home Assistant.
 - Discovery admission uses a bounded request queue, a token bucket, response caching, 50 ms mDNS
   pacing, and lifecycle serialization to limit CPU, memory, and LAN amplification.
 
@@ -46,12 +50,22 @@ remain horizontally reachable, and labeled buttons retain their natural text wid
 
 Native headless review found a real regression: a shared action helper combined a 44×44 minimum
 target with shrink permission, turning **Previous**, **Play / Pause**, **Next**, and **Close** into
-44-pixel squares. The helper now disables shrinking for labeled actions. The repaired Release DLL
-was rebuilt and recaptured at 720×760 and 520×480; the focused native suite passes 29 cases / 261
-assertions, all five Home Assistant CTest entries pass, static layout checks pass 21/21, and the
-browser matrix passes 156/156 width/zoom/language combinations.
+44-pixel squares. The helper now disables shrinking for labeled actions. Static layout checks pass
+21/21, and the browser matrix passes 156/156 width/zoom/language combinations.
 
-The captures are stored under
+The final focused native suite passes **30 cases / 267 assertions**, and all **5/5** Home Assistant
+CTest entries pass. The final `BambuStudio.dll` is 151,299,584 bytes, timestamped
+`2026-07-28 07:43:39 -04:00`, with SHA-256
+`DF653CFF9E51B2052E1D23322C24C9D38D806AD8D314FADC437606DAE1581ECA`.
+The primary corrected English captures
+[`dialog-720x760-after-text-action-fix.png`](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/screenshots/smart-home/dialog-720x760-after-text-action-fix.png)
+and
+[`dialog-520x480-after-text-action-fix.png`](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/screenshots/smart-home/dialog-520x480-after-text-action-fix.png)
+were recaptured from that exact final DLL. The media-action close-up uses the preceding
+layout-identical `EBF646…` DLL; the later changes affect only printer-import scheduling and
+alert-light cancellation cleanup, not dialog layout.
+
+All captures are indexed under
 [`docs/screenshots/smart-home/`](https://github.com/Ding-Ding-Projects/BambuStudio/tree/master/docs/screenshots/smart-home).
 They are native English evidence. Native bilingual capture, a real Home Assistant confirmation
 flow, and physical-printer verification remain separate open gates tracked in issue #16.
