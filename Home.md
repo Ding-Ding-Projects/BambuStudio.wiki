@@ -14,6 +14,20 @@ The in-repository docs are canonical; this wiki is a distilled overview. Start a
 [ROADMAP](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/ROADMAP.md), and
 [HANDOFF](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/HANDOFF.md).
 
+## The Pages site is now a tabbed application (2026-07-28)
+
+The published site at <https://ding-ding-projects.github.io/BambuStudio/> was rebuilt from a single
+scrolling landing page into a browser-style tabbed application: eight tabs with a pinnable,
+draggable, groupable, searchable strip; English and Hong Kong Cantonese copy at five funny levels
+per language on two independent sliders; a full ECMAScript regex builder behind every search bar; a
+changelog viewer over every published release; non-blocking notifications; and a one-in-a-hundred
+dim sum surprise. Its deploy is gated on 444 measured layout cases in a real headless browser.
+
+- **[The Pages site](Pages-Site)** — tabs, language and tone, the regex builder, the changelog
+  viewer, and the deploy gate.
+- [Site documentation](https://github.com/Ding-Ding-Projects/BambuStudio/tree/master/docs/features/pages)
+- [Captures of the live site](https://github.com/Ding-Ding-Projects/BambuStudio/tree/master/docs/screenshots/pages)
+
 ## Interactive visual showcase (2026-07-27)
 
 The [GitHub Pages landing page](https://ding-ding-projects.github.io/BambuStudio/) and interactive
