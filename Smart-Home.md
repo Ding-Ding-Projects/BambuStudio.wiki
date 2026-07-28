@@ -54,14 +54,16 @@ target with shrink permission, turning **Previous**, **Play / Pause**, **Next**,
 21/21, and the browser matrix passes 156/156 width/zoom/language combinations.
 
 The final focused native suite passes **30 cases / 267 assertions**, and all **5/5** Home Assistant
-CTest entries pass. The final `BambuStudio.dll` is 151,299,584 bytes, timestamped
-`2026-07-28 07:43:39 -04:00`, with SHA-256
-`DF653CFF9E51B2052E1D23322C24C9D38D806AD8D314FADC437606DAE1581ECA`.
+CTest entries pass. The final incremental GUI relink completed in **214.808 s**, followed by a
+no-change build in **8.544 s**. The final `BambuStudio.dll` is 151,299,584 bytes, timestamped
+`2026-07-28 08:15:46 -04:00`, with SHA-256
+`41BB1BFC754E3184C5908E2145A93E3640D3866E59380F32EEFF7A76F418E972`.
 The primary corrected English captures
 [`dialog-720x760-after-text-action-fix.png`](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/screenshots/smart-home/dialog-720x760-after-text-action-fix.png)
 and
 [`dialog-520x480-after-text-action-fix.png`](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/docs/screenshots/smart-home/dialog-520x480-after-text-action-fix.png)
-were recaptured from that exact final DLL. The media-action close-up uses the preceding
+were recaptured from that exact final DLL and were bit-identical to the tracked images. The
+media-action close-up uses the preceding
 layout-identical `EBF646…` DLL; the later changes affect only printer-import scheduling and
 alert-light cancellation cleanup, not dialog layout.
 
