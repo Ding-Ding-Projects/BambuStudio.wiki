@@ -66,7 +66,7 @@ A push touching the site runs, before anything is uploaded:
 
 | Suite | Cases |
 |:---|:-:|
-| Static contracts (copy ladders, placeholder parity, facts-per-level, key coverage, regex bounds, date parsing, changelog integrity, dim sum) | 44 |
+| Static contracts (copy ladders, placeholder parity, facts-per-level, key coverage, regex bounds, date parsing, changelog integrity, dim sum, workflow shape, kit terminology) | 66 |
 | Runtime — landing page: 13 widths × 4 display scales × 3 language modes | 156 |
 | Runtime — every tab: 4 widths × 3 scales × 3 languages × 8 tabs | 288 |
 
@@ -75,6 +75,42 @@ overflowing fails the deploy. Because the harness fails on `scrollWidth > width`
 use `text-overflow: ellipsis` or a horizontally scrolling container anywhere — both hide a clip
 rather than fix it. Long strings wrap, which is why bilingual mode at 200% scale is a first-class
 layout case.
+
+### What can and cannot deploy
+
+The `github-pages` environment on this fork accepts deployments **only from `master`**. A job gated
+on that environment at any other ref is refused *before its first step runs* — three seconds, zero
+steps, no log, conclusion `failure`. There is nothing to read, which makes it a genuinely confusing
+failure the first time you meet it.
+
+That is what made the `release` trigger fail **12 times out of 12**: a release event runs at the
+**tag** ref (`md3-v57`), not at `master`. Every published release left a red X, and the changelog
+refresh it was added for never once happened.
+
+Anything that must deploy off a non-`master` ref has to dispatch a `master` run instead. The
+`redeploy-on-release` job does exactly that and holds no environment of its own; the run it starts
+arrives as `workflow_dispatch` and deploys normally. It cannot use `GITHUB_TOKEN` — GitHub blocks a
+token-triggered run from triggering another, so the dispatch would return `204` and do nothing — so
+it uses `TOKEN_GITHUB`, the owner PAT this repository actually has, and warns in the log rather than
+failing when no PAT is configured. It also keeps its own concurrency group, so a release cannot
+cancel a deploy midway and then put nothing in its place.
+
+## Terminology
+
+The material vocabulary is **ink**, and the unit that feeds it is the **Ink Dispenser**. That is
+display text only: `filamentRows`, `?view=filament`, `.bbsflmt` and the native `.po` msgids keep
+their upstream spelling, because bindings and file formats match on them.
+
+One file is the exception worth knowing: `ui-md3/app/i18n.resources.js` is keyed on the **rendered
+English string**, not on a msgid. Rename display text without renaming its keys and every lookup
+misses and falls back to English — silently, with nothing anywhere reporting a problem. That
+happened, and the terminology script could not see it because it checks values, not lookups.
+
+The MD3 UI kit under `design-system/` is published too, at `/app/design-system/`, and it sat outside
+every terminology check for three passes while still reading "Filament Manager". `site.test.mjs` now
+sweeps it, and also asserts the assembled `index.html` still contains the phrases its `.jsx` sources
+produce — the kit's header claims an assembler inlines them, no such assembler exists in the tree,
+and the two are kept in step by hand.
 
 ## Reproducing the gate locally
 
@@ -86,7 +122,7 @@ node ui-md3/tests/serve.mjs _site 4173 &
 BAMBU_PAGES_TEST_URL=http://127.0.0.1:4173/index.html node --test ui-md3/tests/runtime-layout-clipping.mjs
 ```
 
-Chrome or Edge is required for the runtime suite; all 444 cases take about three minutes.
+Chrome or Edge is required for the runtime suite; all 450 cases take about three minutes.
 
 ## Dim sum
 
