@@ -1,5 +1,18 @@
 # Releases
 
+> [!NOTE]
+> **Build repair status, 2026-09-25:** The repository's `main` branch contains the
+> Preferences tab API repair, Command Palette syntax repair, and preset export
+> image fallback at `6733303f5debe32cda0eaf90b192a92899dd5984`.
+> A local Windows Release build linked successfully, and the rebuilt application
+> opened Preferences and switched from Appearance to General on a hidden desktop.
+> [Issue #38](https://github.com/Ding-Ding-Projects/BambuStudio/issues/38)
+> includes genuine before/after images and build hashes. The
+> [hosted build and release run](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/36211209124)
+> was still in progress when this note was written. Read that run and its linked
+> release before treating the hosted package as verified. Older process notes
+> below are historical and may describe a previous branch or release policy.
+
 > **2026-07-24 pipeline repair:** the push trigger is now **branches-only** and the release job
 > refuses tag refs — a bare `push: {}` also matched the tags the release job itself created, which
 > produced an unbounded loop of mis-titled echo releases (since purged; tags preserved). The
