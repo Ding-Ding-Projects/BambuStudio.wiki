@@ -105,3 +105,22 @@ superseded master build. Subsequent runs use the `TOKEN_GITHUB` path above.
    repository, as described in the canonical supply-chain document.
 3. Remember the installer is unsigned: SmartScreen warnings are expected, and the checksum plus
    attestations stand in for — but do not replace — Authenticode.
+
+## Dependency security alerts
+
+On 2026-09-29 the 17 open Dependabot alerts that every push reported were triaged in
+[issue #47](https://github.com/Ding-Ding-Projects/BambuStudio/issues/47). None of the flagged
+packages ships in the Windows installer or on the GitHub Pages site: all of them are build, lint or
+test tools of the device page (`src/slic3r/GUI/DeviceWeb/device_page`) or of the `tests/web-e2e`
+harness, and none of their vulnerable code paths is reachable from outside the build machine.
+
+- Three security pins in the device page's `pnpm.overrides` held versions inside an advisory range
+  and were raised one patch release each: `js-yaml` 4.3.2, `nanoid` 3.3.18 and `undici` 7.29.1. The
+  built page is byte-identical before and after.
+- All 17 alerts are dismissed, each with its reason on the alert: 13 as "vulnerable code is not
+  used" and 4 as "inaccurate" because the lockfile on `main` no longer holds the flagged version.
+- The repository's dependency graph reports disabled, so Dependabot does not rescan pushes. Check
+  the lockfile versions directly before trusting the alert list.
+
+The triage method and the full decision table are in
+[Dependency security alerts](https://github.com/Ding-Ding-Projects/BambuStudio/blob/main/docs/features/releases/dependency-security-alerts.md).
