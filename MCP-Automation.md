@@ -39,4 +39,4 @@ HTTP 必須認證；非本機連線亦必須用 HTTPS。列印要求有持久識
 
 ## Hosted verification checkpoint
 
-Candidate `65dc4577fb29f2d00fd525a1de11e370784c5b3e` passed all 24 managed checks in [run 37045639569](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/37045639569), with zero failed or skipped checks. Native compilation for this candidate is still running. The preceding candidate passed native compilation and packaging; that does not establish installed-runtime success for this candidate.
+Candidate `65dc4577fb29f2d00fd525a1de11e370784c5b3e` passed all 24 managed checks in [run 37045639569](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/37045639569), with zero failed or skipped checks. Native compilation, payload validation, companion staging, Squirrel creation, and package validation passed in job `110966508477`. Release job `110986759894` remained in progress at its one-hour observation boundary. Installed-runtime verification remains incomplete. The run was not canceled.
