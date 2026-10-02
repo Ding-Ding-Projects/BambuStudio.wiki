@@ -5,7 +5,7 @@ The current candidate is on `feature/mcp-integration`; default-branch integratio
 and packaged runtime verification are pending.
 
 The companion provides standard-input/output MCP, authenticated Streamable HTTP
-at `/mcp`, and a JSON CLI backed by one command service. Its 19 typed tools cover
+at `/mcp`, and a JSON CLI backed by one command service. Its 20 typed tools cover
 capability discovery, running instances, projects, model import, presets,
 settings, native or headless slicing, archive export, printer control and jobs.
 
@@ -36,3 +36,7 @@ MCP 同命令列共用同一套操作服務，原生控制要明確啟用，而�
 HTTP 必須認證；非本機連線亦必須用 HTTPS。列印要求有持久識別碼，遇到不確定提交結果唔會自行重印。
 目前只支援已核實單噴嘴配單一外置線材，AMS 同雙噴嘴未支援。實體打印機未經本次工作驗證。
 編譯、測試、安裝同執行全部喺託管機進行，未通過嘅步驟唔會當完成。
+
+## Hosted verification checkpoint
+
+Candidate `65dc4577fb29f2d00fd525a1de11e370784c5b3e` passed all 24 managed checks in [run 37045639569](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/37045639569), with zero failed or skipped checks. Native compilation for this candidate is still running. The preceding candidate passed native compilation and packaging; that does not establish installed-runtime success for this candidate.

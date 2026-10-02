@@ -2,9 +2,9 @@
 
 Maintain the MCP automation wiki page for Bambu Studio issue #53 and discussion
 #54. Source implementation is on the application's `feature/mcp-integration`
-branch at `cd13252c5e6bac330583c1e1e3e25921bf2b3175`.
+branch at `65dc4577fb29f2d00fd525a1de11e370784c5b3e`.
 
-Hosted run 37040835823 passed all 24 managed checks, including real stdio and
+Hosted run 37045639569 passed all 24 managed checks, including real stdio and
 HTTP exchanges, and published the self-contained companion. Native compilation
 is still pending. Packaged runtime, captures and physical printers have not been
 verified. No local build, test, installation or application execution is allowed
