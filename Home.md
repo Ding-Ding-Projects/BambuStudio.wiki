@@ -1,5 +1,12 @@
 # Bambu Studio MD3
 
+## MCP automation, implementation in progress
+
+See [[MCP and command-line automation|MCP-Automation]] for the current
+transport, native control and verification boundaries. This feature is not yet
+verified or integrated into the default branch. Earlier entries below retain
+their original historical context.
+
 This fork's maintained delivery target is the native Windows build of Bambu Studio with its UI
 rebuilt on Material Design 3. The production wxWidgets/C++ application consumes a single vendored
 MD3 design system (`ui-md3/design-system/`, mirrored exactly by
