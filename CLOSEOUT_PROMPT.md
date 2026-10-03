@@ -1,30 +1,32 @@
 # Automation documentation continuation
 
-Maintain the existing MCP automation wiki page for Bambu Studio issue #53 and
-discussion #54. Source integration branch feature/ui-integration is preserved
-at 22be586200b2bfdd85bf460d8fece54ad0d64d5c. Main remains
-ce883543177ef7df46fa5b798dcc5c7f3d2f8020. This wiki uses its host-required master
-publishing branch; preserve historical evidence sections.
+Continue Bambu Studio issue #53 and discussion #54. Integration branch
+feature/ui-integration is preserved at 76016d76f0c7dcaaa3392a5e49a80179e69e1ac8;
+main remains ce883543177ef7df46fa5b798dcc5c7f3d2f8020. This wiki retains its
+host-required master branch and historical evidence sections.
 
-MCP baseline ce61d22e390e4bf69938730434f1e494fa34f7a9 passed 27 managed checks
-and produced md3-v187. Installed attempt 37084928659 installed successfully,
-then failed before MCP interaction on a fixture path. The source fix passed
-focused hosted checks but still needs a matching installed package.
+Focused combined run 37085341046 passed at 6bc6656efc001fdf27d2ea22e7a64824bd80a1c5.
+Builds 37088514258 and 37088918536 compiled and packaged successfully, but
+publication was canceled by the old single-pending queue. Their packages remain
+preserved. Repair 072c51cc7040c1d5d04ea875a6142ae6cb41f250 adds queue:max for
+new executions, bounded to 100 pending jobs. Do not claim retroactive repair.
 
-Focused combined run 37085341046 passed both jobs at 6bc6656efc001fdf27d2ea22e7a64824bd80a1c5.
-Full build 37085334409 failed on incomplete wxGLCanvas. Reviewed repair f8de85ce2
-is compiling in 37088514258; newer 37088918536 includes the native scale hook.
-Neither has a verified current combined package at this record.
+Run 37091384649 measured 1920x1080 and 125%/120 DPI, restored the original
+1024x768 and 100%/96 DPI, and verified contained termination. Run 37091873727
+passed 9/9 focused contracts in 12288 ms. Installed minimum interaction is pending.
+Higher-scale attempts remain unsuccessful. Run 37092218449 restored the display
+but returned unavailable for both diagnostic captures, producing no encrypted
+images. Repair observability before repeating the same attempt.
 
-Scale run 37088755758 passed 125%/120 DPI selection, restoration to 100%/96 DPI,
-and contained termination. The overall run failed because 150%/200% options
-were absent from observation. Read-only capability run 37089435143 passed with 13 modes up to 1920x1080.
-Resolution attempts stopped before mutation; diagnostic 37091086128 is pending.
-Product DPI, real menus, vocabulary flows, cancellation, combined actions,
-minimum-size behavior and the full language/theme/scale matrix remain pending.
+The administrative evidence decoder is under independent review. Installed MCP,
+menus, vocabulary replacement/persistence/reset, cancellation, combined print/send,
+minimum dimensions and the full language/theme/scale matrix remain unfinished.
+Obtain a matching published package, bind every runtime result to source and
+package hashes, and inspect genuine encrypted images before accepting behavior.
+Keep final printer confirmation; no physical printing or transfer is authorized.
 
 All product compilation, tests, installation and execution stay on hosted
-Windows runners. No physical printing or transfer is authorized. No cleanup
-has occurred. Incomplete work remains retained. Next: preserve reviewed probe,
-inspect hosted evidence, obtain matching package and runtime proof, then update
-this page and finish verified main integration and authorized archive/cleanup.
+Windows runners. Integrate only completed verified work into main, prove its
+remote SHA and final CI result, then archive and verify all relevant worktrees
+and Git state before removing only inactive clean owned ancestor-proven candidates.
+No cleanup has occurred. This documentation update is preservation, not completion.

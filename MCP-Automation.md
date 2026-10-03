@@ -145,3 +145,41 @@ No product run, physical printer command or cleanup is claimed by this update.
 支援解像度唔代表高縮放選項已經出現。兩次設定嘗試都喺改動之前停低；
 新診斷分清枚舉冇結果同回傳標頭數值，只跑一次 125% 共用路徑。
 最小視窗拖曳已有源碼審核，但目前桌面放唔落起始視窗，實際畫面仍待驗證。
+
+## Measured restoration and remaining runtime evidence, 2026-10-03 UTC
+
+Run 37091384649 passed at 7bd7420c7972aa186d246c76c93265600d8cd2ee:
+1920x1080 and 125%/120 DPI were measured, then 1024x768 and 100%/96 DPI
+were restored. Both contained process trees terminated. These are Settings
+measurements, not application rendering evidence.
+
+Run 37091873727 passed nine focused lifecycle and input-recovery contracts
+in 12288 ms at 85ca11b4f865f4a9d01e584426a3d958cca8919b. The restricted
+minimum-resize route still requires a matching package and installed interaction.
+
+Runs 37088514258 and 37088918536 compiled and packaged successfully, but their
+publication jobs were canceled by the previous single-pending concurrency rule.
+Their uploaded packages remain preserved. Reviewed repair 072c51cc7040c1d5d04ea875a6142ae6cb41f250
+sets the bounded pending queue to 100 without canceling the running job.
+Historical workflow reruns retain the old rule. This repair is not retroactive.
+
+The 150% attempt 37091590432 stopped before input at validate_foreground;
+the 200% attempt 37091591864 found no matching option after expansion. Both
+restored the original display. Diagnostic run 37092218449 at
+76016d76f0c7dcaaa3392a5e49a80179e69e1ac8 also stopped at match_option and
+restored the display, but both encrypted-capture phases returned unavailable.
+No encrypted images were produced, so no pixel review can be claimed.
+
+Main remains ce883543177ef7df46fa5b798dcc5c7f3d2f8020. Installed menus,
+personal-vocabulary persistence, cancellation and combined actions remain
+unverified for the combined candidate. No physical printer action or cleanup
+was performed. All product execution remains on hosted Windows runners.
+
+### 廣東話
+
+獨立設定驗證已量到 1920x1080、125% 同 120 DPI，亦成功還原原有設定。
+九項程序同輸入復原測試通過，但唔代表產品介面已驗證。
+兩個舊版本已編譯同封裝，發布排隊卻被舊有規則取消；安裝包仍然保留。
+新版已加入有上限嘅發布隊列，舊執行唔會自動獲得修正。
+200% 診斷冇產生加密圖片，所以畫面、其餘縮放、最小視窗同產品流程仍未完成。
+未執行實體打印、傳送或刪除工作。
