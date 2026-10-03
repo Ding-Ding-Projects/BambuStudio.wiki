@@ -310,3 +310,21 @@ A bounded persistent MCP holder is under implementation and independent review.
 No loader output was accepted, and the product initializer remains unidentified.
 Source receipt: `hosted-startup-creation-37098366121.json`. Both records and the
 continuation are preserved at `ad5a76a361573462f4aeccfd3e90bd3f10aca81b`.
+
+## Whole-interface motion continuation, 2026-10-03 UTC
+
+Source preservation is verified at `05240c9b48a9459d5fc346a8ceb7baf69d0ef089` on
+`feature/ui-integration`. Shared motion policy and lifetime foundation c309da8a,
+assembly Export search and canvas regex parity have independent source reviews.
+Whole-interface motion, actual menu interaction and rendered behavior remain incomplete.
+Controls/tabs, notifications/progress and transient entrances are being extended.
+Reduced motion, immediate cancellation and interruptible owner-safe transitions
+remain requirements on every affected surface.
+
+Run 37099135961 failed after nine Python cases and four desktop rejections,
+before product launch. The actual absence contract failed without retained child
+exit/stage evidence. A working-directory mismatch is unproved. Reviewed repair
+398dffea binds absolute helper paths and retains safe numeric classifications.
+Changed hosted runs 37100209956 and 37100211528 target ea1464255; results remain
+pending. No final integrated-main verdict or current product capture exists.
+All product execution remains hosted-only; no physical printing or transfer.
