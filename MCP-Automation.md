@@ -1,5 +1,25 @@
 # MCP and command-line automation
 
+## Current verification repair, 2026-10-03
+
+Integration source9c18092a021133451fe83bfecf58c9543a1d08d9 is preserved on the
+remote integration branch. The const color-lookup declaration and definition are
+repaired without algorithm changes. Combined run37138948887 at68dabac8f16b83065c0e58a05e687a0708f3ecde
+is compiling after protocol/CLI contracts passed; no final verdict exists.
+
+Authenticated startup37103711674 verified target identity and both Job memberships,
+then raised during desktop lookup before continuation. Four exact CRLF verifier
+hashes and the restricted log hash matched. Split native observations are now
+reviewed and integrated: changed contracts37139070022 and diagnostic37139071425
+are pending at9c18092a0. No ownership predicate or deadline was weakened.
+
+Latest allowance reading99% remaining; new feature work stays frozen. All nine
+checked-out trees have zero tracked or eligible untracked changes and no stashes.
+No local product execution, physical printing, main integration, archive or deletion.
+Main remainsce883543177ef7df46fa5b798dcc5c7f3d2f8020. Installed flows and rendered
+acceptance still require an exact matching package and genuine evidence.
+
+
 ## Verified priority update, 2026-10-03 UTC
 
 The current priority is a green combined hosted result. New feature work is
