@@ -1,7 +1,7 @@
 # MCP and command-line automation
 
 Implementation is in progress under [issue #53](https://github.com/Ding-Ding-Projects/BambuStudio/issues/53).
-The current candidate is on `feature/mcp-integration`; default-branch integration
+The current combined candidate is on `feature/ui-integration`; default-branch integration
 and packaged runtime verification are pending.
 
 The companion provides standard-input/output MCP, authenticated Streamable HTTP
@@ -40,3 +40,33 @@ HTTP 必須認證；非本機連線亦必須用 HTTPS。列印要求有持久識
 ## Hosted verification checkpoint
 
 Candidate `65dc4577fb29f2d00fd525a1de11e370784c5b3e` passed all 24 managed checks in [run 37045639569](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/37045639569), with zero failed or skipped checks. Native compilation, payload validation, companion staging, Squirrel creation, and package validation passed in job `110966508477`. Release job `110986759894` remained in progress at its one-hour observation boundary. Installed-runtime verification remains incomplete. The run was not canceled.
+
+## Current combined verification, 2026-10-02
+
+The MCP baseline ce61d22e390e4bf69938730434f1e494fa34f7a9 passed 27 managed
+checks and was published as md3-v187 by run 37054493889. Installed attempt
+37084928659 validated and installed that package, then failed before MCP
+interaction on a fixture lookup. The path correction is now included in the
+combined candidate; it needs a newly built package for runtime verification.
+
+Combined source 6bc6656efc001fdf27d2ea22e7a64824bd80a1c5 passed both jobs in
+[focused run 37085341046](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/37085341046):
+16 language cases/199 assertions, three vocabulary cases/45 assertions, four
+archive cases/103 assertions, sequential/concurrent vocabulary persistence,
+seven cancellation observation tests and three fixture path tests, alongside
+the canvas, preview, source and slicing contracts. These are not rendered UI
+or physical-printer results.
+
+The preserved source at 9be2b964f7f21adce0c45d610b0d813576f4c258 includes
+independently reviewed hosted display discovery and measured-minimum viewport
+support. First discovery run 37085520686 returned
+settings_window_missing_or_ambiguous with verified worker exit and no display
+mutation. Higher DPI, genuine menu/vocabulary/cancellation captures and final
+main-branch verification remain pending. No cleanup deletion has occurred.
+
+### 廣東話
+
+MCP 基線已有 27 項檢查通過同安裝包；安裝驗證成功後，互動前遇到模型路徑問題，
+修正已加入合併候選版本。合併版本嘅指定原生檢查全部通過，但唔代表畫面或打印機
+已驗證。顯示探索首次搵唔到唯一頂層設定視窗，程序退出已核實，冇改顯示設定。
+高 DPI、選單、詞彙、取消操作真實畫面同 main 最終結果仍待驗證，未刪除任何工作。
