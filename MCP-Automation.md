@@ -94,3 +94,28 @@ Genuine encrypted screenshots remain pending. Remote main is still
 五項程序生命週期檢查全部通過，但三個縮放比例仍然未能驗證。
 還原至 100%／96 DPI 已確認；還原成功唔等於新比例成功。
 新診斷會分清輸入、選單展開、選項配對同 DPI 收斂，程式畫面證據仍然待驗證。
+
+## Measured scale and compilation repair, 2026-10-03 UTC
+
+Standalone run [37088755758](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/37088755758)
+passed its 125% job: Settings measured 120 DPI, restored to 100%/96 DPI, and every
+contained child terminated. The overall run failed because 150% and 200% found
+no matching option after expansion. Only 100% and 125% were observed. This is
+Settings evidence, not application rendering evidence. A read-only monitor-mode
+probe is under review before any further higher-scale attempt.
+
+Combined build [37085334409](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/37085334409)
+failed because AutomationBridge.cpp used an incomplete wxGLCanvas type. The
+independently reviewed header fix is preserved through f8de85ce237b127adb7bc6d033696e6afbf6adbf.
+Build 37088514258 is compiling that repair. Build 37088918536 targets
+f2f29fd4e81ea119e5557d20766f13132bbe2c83 and includes the optional contained native
+runtime adapter. Both remain unverified at this record. No current combined
+package or installed UI result is claimed.
+
+### 廣東話
+
+125% 獨立驗證已量到 120 DPI，並還原至 100%／96 DPI，所有受控子程序亦已退出。
+150% 同 200% 展開選單後仍然搵唔到對應選項，所以整體執行失敗，未可以當高 DPI
+矩陣完成。唯讀螢幕模式探測仍在審核，唔會靠重試同一個缺失選項扮有進展。
+合併編譯因 wxGLCanvas 型別未完整定義而失敗，所需標頭修正已保存；新編譯仍在進行。
+目前冇聲稱合併安裝包、實際介面、打印機或清理工作已完成。
