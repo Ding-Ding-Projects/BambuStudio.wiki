@@ -212,3 +212,36 @@ Main integration, final combined verification and archival cleanup remain open.
 環境都唔支援。圖片含帳戶資料，原圖只作私人證據，唔會公開。
 md3-v190 已有五個發布檔案；MCP、詞彙同取消流程開始託管安裝驗證，結果未定。
 最小視窗仍等新版封裝，main 合併、最終驗證同備份清理未完成。
+
+## Latest diagnostic state, 2026-10-03 UTC
+
+Preservation source is 91dc1720bb4a795868c2d02655dae771d6842d49 on
+feature/ui-integration. Main remains ce883543177ef7df46fa5b798dcc5c7f3d2f8020.
+No final integration or deletion is complete.
+
+Cancellation contract run 37095515540 passed 18 cases, including a deliberate
+production epoch mutation. Display run 37095764151 passed 13 lifecycle cases
+in 14127 ms, then failed 200% selection. Two independent genuine image reviews
+confirmed complete 100%, 125%, 150% and 175% rows after an acknowledged page
+round trip. The original resolution and 96 DPI were restored. Images contain
+account identity and remain private. Product DPI is not established.
+
+The three installed v190 flows stopped before interaction. Startup-only run
+37095786787, independently bound to product and verifier identities, confirms
+natural exit 4294967295 (0xFFFFFFFF) and empty stdout/stderr. Cause remains
+unknown. Reviewed bounded isolated native-log collection is now running in
+37096346917; no product acceptance can result from diagnostic completion.
+
+Targeted 150% run 37096062899 is pending. A single changed 200% diagnostic,
+37096376814, uses the previously observed 1600x1200 mode; availability is not
+predicted. Native minimum sizing remains restricted to 1920x1080.
+The one-hour observation window for build 37092713387 ended with publication
+pending after successful build/package jobs; its final verdict is unverified.
+
+### 廣東話
+
+取消證據十八項檢查通過，顯示生命週期十三項亦通過，但 200% 配置未成功。
+兩位審核者確認真實選單完整顯示 100%、125%、150% 同 175%，原有設定已還原。
+圖片含帳戶資料，唔會公開，亦唔代表產品 DPI 已驗證。
+安裝程序自行以 0xFFFFFFFF 退出，串流冇字，原因未明；有上限嘅加密日誌
+診斷正在進行。150% 同較高模式嘅 200% 診斷仍待結果，main 同清理未完成。
