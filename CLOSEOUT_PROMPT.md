@@ -2,7 +2,7 @@
 
 Maintain the existing MCP automation wiki page for Bambu Studio issue #53 and
 discussion #54. Source integration branch feature/ui-integration is preserved
-at f2f29fd4e81ea119e5557d20766f13132bbe2c83. Main remains
+at 22be586200b2bfdd85bf460d8fece54ad0d64d5c. Main remains
 ce883543177ef7df46fa5b798dcc5c7f3d2f8020. This wiki uses its host-required master
 publishing branch; preserve historical evidence sections.
 
@@ -18,7 +18,8 @@ Neither has a verified current combined package at this record.
 
 Scale run 37088755758 passed 125%/120 DPI selection, restoration to 100%/96 DPI,
 and contained termination. The overall run failed because 150%/200% options
-were absent from observation. A read-only capability probe is under review.
+were absent from observation. Read-only capability run 37089435143 passed with 13 modes up to 1920x1080.
+Resolution attempts stopped before mutation; diagnostic 37091086128 is pending.
 Product DPI, real menus, vocabulary flows, cancellation, combined actions,
 minimum-size behavior and the full language/theme/scale matrix remain pending.
 

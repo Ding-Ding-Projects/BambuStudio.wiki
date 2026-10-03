@@ -119,3 +119,29 @@ package or installed UI result is claimed.
 矩陣完成。唯讀螢幕模式探測仍在審核，唔會靠重試同一個缺失選項扮有進展。
 合併編譯因 wxGLCanvas 型別未完整定義而失敗，所需標頭修正已保存；新編譯仍在進行。
 目前冇聲稱合併安裝包、實際介面、打印機或清理工作已完成。
+
+## Read-only capability and bounded diagnosis, 2026-10-03 UTC
+
+Read-only run 37089435143 passed: one active 1024x768 display exposes 13
+supported modes up to 1920x1080. Supported modes do not establish available
+scale options. Resolution-enabled attempts 37090148387 and 37090623816 failed
+before mutation at capture_original_resolution. Their receipts prove termination,
+not successful provisioning.
+
+Source 22be586200b2bfdd85bf460d8fece54ad0d64d5c preserves two independently
+reviewed diagnostic changes distinguishing absent enumeration results from
+returned buffer/header values. Run 37091086128 uses only 125% to diagnose the
+shared pre-input path. Mode acceptance, recovery and process containment remain
+strict. Full scale coverage and real application pixels remain unverified.
+
+The interactive minimum-resize implementation is source-reviewed but cannot
+fit its required starting frame on the current 1024-pixel display. It requires
+proven resolution provisioning and a separately reviewed runtime combination.
+No product run, physical printer command or cleanup is claimed by this update.
+
+### 廣東話
+
+唯讀探測確認一個 1024x768 螢幕，同 13 個最高至 1920x1080 嘅支援模式。
+支援解像度唔代表高縮放選項已經出現。兩次設定嘗試都喺改動之前停低；
+新診斷分清枚舉冇結果同回傳標頭數值，只跑一次 125% 共用路徑。
+最小視窗拖曳已有源碼審核，但目前桌面放唔落起始視窗，實際畫面仍待驗證。
