@@ -46,9 +46,10 @@ The eventual combined product requires its own hosted build and installed eviden
 including title changes across show/hide/reopen and stacked Plate Settings geometry.
 See [integration readiness](https://github.com/Ding-Ding-Projects/BambuStudio/blob/667ae19a1d2447b9e9b1e33d612611ec8e52b747/docs/features/automation/integration-readiness.md).
 No actual merge, final green-main result, archive or deletion is claimed.
+The requested upstream update check fetched default master tip `da8b44ee34dd349f2ae0df3f1cbae366df482354` from `bambulab/BambuStudio`. Explicit ancestry checks succeeded against integration source `667ae19a1` and remote main `0c967a557`, with zero missing commits in both. No upstream product merge was needed.
 Earlier sections below are historical.
 
-Evidence source: [`667ae19a1d2447b9e9b1e33d612611ec8e52b747`](https://github.com/Ding-Ding-Projects/BambuStudio/commit/667ae19a1d2447b9e9b1e33d612611ec8e52b747).
+Evidence source: [`63b003c2a9b511c9130132fbb768b7b26739149b`](https://github.com/Ding-Ding-Projects/BambuStudio/commit/63b003c2a9b511c9130132fbb768b7b26739149b).
 
 ## Verified priority update, 2026-10-03 UTC
 
