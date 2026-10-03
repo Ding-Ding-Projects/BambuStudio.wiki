@@ -276,3 +276,22 @@ Main integration, full rendered matrix and cleanup remain incomplete.
 兩位審核者核對真實選擇前圖片，原圖含帳戶資料所以唔公開，亦唔當產品證據。
 新診斷只收集獨立暫存目錄嘅加密啟動器線索，原因仍未明。200%最小外框
 係1520x980，下一步量度真實最小框，唔用程式縮細嘅畫面充當驗證。
+
+## Focused verification update, 2026-10-03 UTC
+
+Source candidate `fe20b56379b0af533be629747f7d710ba24f00d3` is preserved on
+`feature/ui-integration`; main remains `ce883543177ef7df46fa5b798dcc5c7f3d2f8020`.
+Hosted runs 37097667386 and 37097668663 passed nine minimum-observation and
+fourteen lifecycle cases at `e23e708d694b2d843f759d9eb828930806afa001`.
+Run 37097740908 passed seven Python and four actual desktop-rejection checks
+at `23cf74f62ace65b6529e250f64bfeea037db7ba2`. No product was started by those
+contract runs; they do not prove rendered behavior. Exact receipts are in
+`docs/features/automation/hosted-focused-contracts-20261003.json` in the source branch.
+
+The from-creation diagnostic [37098366121](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/37098366121)
+is running against immutable md3-v190 to identify the initializer behind native
+error 1114. The vocabulary-only [37098551711](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/37098551711)
+is queued at fe20b5637. Malformed/schema preservation and actual original getter
+observations passed two independent source reviews; compilation, live controls
+and the 28 genuine captures remain pending. No physical printing or transfer
+is authorized. No main acceptance, final matrix, archive or deletion is claimed.
