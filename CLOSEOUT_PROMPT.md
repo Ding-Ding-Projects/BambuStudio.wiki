@@ -30,3 +30,13 @@ Windows runners. Integrate only completed verified work into main, prove its
 remote SHA and final CI result, then archive and verify all relevant worktrees
 and Git state before removing only inactive clean owned ancestor-proven candidates.
 No cleanup has occurred. This documentation update is preservation, not completion.
+
+Latest state, 2026-10-03 04:02 UTC: source b282a05c14c54c8063f31f38b2605bbd8b9206b6
+passed 11/11 focused hosted contracts in run 37094628859 (13615 ms).
+Both encrypted images from 37094061673 have passed private integrity and
+independent pixel review. The complete menu has only 100% and 125% on this page;
+higher scales remain unverified. Visible account information prevents publication.
+Release md3-v190 at 35d1074faea221fa4f289f1db1e0ee428a90d701 now supports baseline
+installed verification: MCP 37094960913, vocabulary 37094962319, cancellation
+37094963874 are pending. Minimum resizing awaits a newer matching package.
+No final main verdict, physical printer action or deletion is claimed.

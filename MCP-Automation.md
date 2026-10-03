@@ -183,3 +183,32 @@ was performed. All product execution remains on hosted Windows runners.
 新版已加入有上限嘅發布隊列，舊執行唔會自動獲得修正。
 200% 診斷冇產生加密圖片，所以畫面、其餘縮放、最小視窗同產品流程仍未完成。
 未執行實體打印、傳送或刪除工作。
+
+## Current evidence, 2026-10-03 04:02 UTC
+
+Run 37094628859 passed 11/11 focused contracts in 13615 ms at
+b282a05c14c54c8063f31f38b2605bbd8b9206b6. This includes actual nested source
+identity lookup and strict optional offscreen-rectangle handling. Settings was
+untouched and process cleanup verified. These checks do not prove product pixels.
+
+Diagnostic run 37094061673 produced two authenticated encrypted captures.
+Two independent reviews inspected both genuine images: the expanded selector
+contains complete 100% and 125% rows, with no clipped third row or menu scrollbar.
+This page cannot currently supply 150% or 200%; it does not prove those values
+are unsupported on every hosted session. The images contain visible account
+information and remain private. No unredacted image is published here.
+
+Published release md3-v190 resolves to 35d1074faea221fa4f289f1db1e0ee428a90d701.
+Its five required assets are uploaded. Hosted installed verification is now
+running: MCP 37094960913, vocabulary 37094962319, cancellation 37094963874.
+Results remain pending. Minimum resizing requires a newer matching package.
+Main integration, final combined verification and archival cleanup remain open.
+
+### 廣東話
+
+十一項聚焦驗證全部通過，耗時 13615 毫秒，冇改設定，程序清理已確認。
+兩位獨立審核者檢視咗兩張真實加密圖片：展開選單完整顯示 100% 同 125%，
+冇第三行被切走或選單捲軸。呢個畫面暫時冇 150% 或 200%，唔代表所有託管
+環境都唔支援。圖片含帳戶資料，原圖只作私人證據，唔會公開。
+md3-v190 已有五個發布檔案；MCP、詞彙同取消流程開始託管安裝驗證，結果未定。
+最小視窗仍等新版封裝，main 合併、最終驗證同備份清理未完成。
