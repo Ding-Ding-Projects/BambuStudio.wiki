@@ -336,12 +336,33 @@ four invalid-desktop checks, four invalid-executable forms, actual absence,
 persistent create/list/close and verified zero-exit contained termination.
 It did not start the product. The runner exposed two Python command matches;
 the prior failed executable argument remains unobserved. Actual from-creation
-run37100674583 targets fixed md3-v190 with verifier d3359fbdf and is running.
+run37100674583 retained partial encrypted output; its original matching key was unavailable.
 
 Reviewed menu and selection feedback are integrated at7f63c689e, with root
-records preserved atd5f84324e. Real wx motion fixture run37100814236 is queued
-at a266dbbf5: fourteen runtime cases plus a required compiled Stop mutation.
+records preserved atd5f84324e. Real wx motion fixture run37100814236 passed
+at a266dbbf5: fourteen runtime cases and 95 assertions; the compiled Stop mutation
+failed specifically at explicit_stop, with one completed case and 22 assertions.
 It injects preference acquisition and does not verify saved settings, OS APIs
 or product pixels. Additional reachable control and disclosure motion is in
 progress. An independently confirmed native-menu filter text-contrast regression
 has a source repair awaiting review; it is not yet a rendered fix.
+
+## Authenticated diagnosis and remaining motion, 2026-10-03 UTC
+
+Integration source c7aefb4b8 includes reviewed choice/disclosure motion, menu
+contrast preservation and catalog metadata repair. Records are preserved at
+f7f86904cad4e7e17fa7fe41e66f5f511ecf8da6. Native run37101358501 and package
+run37101358049 target c7aefb4b8; their final results remain pending.
+
+Run37101357236 opened through the authenticated version-3 reader. Two independent
+reviews establish missing matching OS symbols for NtGlobalFlag in nt!_PEB.
+The debugger emitted initial target identity but never obtained sls readback;
+no g command was sent. Exit2 follows the bounded acknowledgement wait. No
+product initializer or rendered success is established. Both process termination
+and desktop closure were verified. A bounded matching-symbol repair is active.
+
+Page-content transitions, canvas tooltips, canvas hover/filter decoration and
+assembly-export frame entrance remain incomplete. New root/nested builder
+scopes and temporal capture helper have source candidates under independent
+review, without installed interaction proof. PrintWindow images cannot be
+assumed to prove compositor-alpha transitions. No main integration or deletion.
