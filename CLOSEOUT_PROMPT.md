@@ -1,53 +1,47 @@
-# Automation documentation continuation
+# Native interface continuation
 
-Continue Bambu Studio issue #53 and discussion #54. Integration branch
-feature/ui-integration is preserved at 76016d76f0c7dcaaa3392a5e49a80179e69e1ac8;
-main remains ce883543177ef7df46fa5b798dcc5c7f3d2f8020. This wiki retains its
-host-required master branch and historical evidence sections.
+## Current continuation, 2026-10-03 UTC
 
-Focused combined run 37085341046 passed at 6bc6656efc001fdf27d2ea22e7a64824bd80a1c5.
-Builds 37088514258 and 37088918536 compiled and packaged successfully, but
-publication was canceled by the old single-pending queue. Their packages remain
-preserved. Repair 072c51cc7040c1d5d04ea875a6142ae6cb41f250 adds queue:max for
-new executions, bounded to 100 pending jobs. Do not claim retroactive repair.
+Preserved integration source is fb4ceb829e0ab12f0da22f82beaeefd6f8ec59f3.
+Main remains ce883543177ef7df46fa5b798dcc5c7f3d2f8020. All nine linked/primary
+working trees were clean at the latest inventory, with no stash. No task source
+is eligible for completed-main cleanup yet.
 
-Run 37091384649 measured 1920x1080 and 125%/120 DPI, restored the original
-1024x768 and 100%/96 DPI, and verified contained termination. Run 37091873727
-passed 9/9 focused contracts in 12288 ms. Installed minimum interaction is pending.
-Higher-scale attempts remain unsuccessful. Run 37092218449 restored the display
-but returned unavailable for both diagnostic captures, producing no encrypted
-images. Repair observability before repeating the same attempt.
+Hosted display150 run37096062899 passed13 lifecycle cases in13126ms and measured
+144DPI at1920x1080. Display200 run37096376814 passed14 cases in13681ms and measured
+192DPI at1600x1200. Both restored original1024x768 and100%/96DPI, with verified
+worker/recovery termination and no uncertainty. Original receipt hashes are in
+both matching docs/features/automation/hosted-display-resolution-<run>.json files.
+Private images precede selection and contain account identity. They show complete
+available options, not postselection DPI or product rendering. Keep them private.
 
-The administrative evidence decoder is under independent review. Installed MCP,
-menus, vocabulary replacement/persistence/reset, cancellation, combined print/send,
-minimum dimensions and the full language/theme/scale matrix remain unfinished.
-Obtain a matching published package, bind every runtime result to source and
-package hashes, and inspect genuine encrypted images before accepting behavior.
-Keep final printer confirmation; no physical printing or transfer is authorized.
+Startup diagnostic37096346917 again confirmed natural exit0xFFFFFFFF, empty
+streams and absent profile log directory. Productmd3-v190 remains bound to
+35d1074faea221fa4f289f1db1e0ee428a90d701. Two independent reviews accepted
+494f9bf3bd214d0a2243cc1af57e186bdab98519: diagnostic-only copied child TEMP/TMP,
+invocation-bound fixed launcher trace,64KiB limit, encrypted after verified
+teardown. Integrated at fb4ceb829. Hosted run 37096825183 failed. Its independent
+eleven-file verifier manifest passed authenticated opening. The isolated trace
+proves Mesa loaded, then LoadLibraryExW(BambuStudio.dll) returned native error
+1114 before the entry point. The failing module or initializer remains unknown.
+See docs/features/automation/hosted-startup-diagnostic-37096825183.json.
+A bounded debugger observation from process creation is under source review.
 
-All product compilation, tests, installation and execution stay on hosted
-Windows runners. Integrate only completed verified work into main, prove its
-remote SHA and final CI result, then archive and verify all relevant worktrees
-and Git state before removing only inactive clean owned ancestor-proven candidates.
-No cleanup has occurred. This documentation update is preservation, not completion.
+Completed hosted checks include native-services37085341046, MCP37054493889 and
+18-case cancellation contract37095515540. Combined37056354867 failed overall.
+Build37092713387 observation expired with publication pending; do not resume
+polling that unchanged operation. Separately observed releasedmd3-v192 targets
+7bd7420c7972aa186d246c76c93265600d8cd2ee, with five uploaded assets. It has no
+launcher delta that would justify repeating the same startup observation.
 
-Latest state, 2026-10-03 04:02 UTC: source b282a05c14c54c8063f31f38b2605bbd8b9206b6
-passed 11/11 focused hosted contracts in run 37094628859 (13615 ms).
-Both encrypted images from 37094061673 have passed private integrity and
-independent pixel review. The complete menu has only 100% and 125% on this page;
-higher scales remain unverified. Visible account information prevents publication.
-Release md3-v190 at 35d1074faea221fa4f289f1db1e0ee428a90d701 now supports baseline
-installed verification: MCP 37094960913, vocabulary 37094962319, cancellation
-37094963874 are pending. Minimum resizing awaits a newer matching package.
-No final main verdict, physical printer action or deletion is claimed.
+Next: read authenticated isolated launcher evidence, repair only an established
+cause, connect measured high-DPI provisioning to native-runtime with independent
+review, then run installed menus/vocabulary/persistence/combined actions/cancel
+and the language/theme/minimum matrix against exact package identities. Keep
+physical printer confirmation; no print or transfer is authorized. Product
+compilation, tests, installation, slicing and UI execution remain hosted-only.
 
-Latest continuation: integration source91dc1720bb4a795868c2d02655dae771d6842d49.
-Cancellation contract37095515540 passed18 cases. Display37095764151 passed13
-lifecycle cases then failed200 selection; genuine private pixels show complete
-100/125/150/175 options, no200. Account identity prevents publication.
-Startup37095786787 authenticated natural exit0xFFFFFFFF with empty streams.
-Bounded encrypted profile-log diagnostic37096346917 is running; cause unknown.
-150% run37096062899 and one1600x1200/200% run37096376814 are pending.
-Build37092713387 observation expired with publication pending, left intact.
-All product execution remains hosted. Preserve incomplete work, do not claim
-main integration, full rendered matrix, physical printer proof or deletion.
+Before final main acceptance: integrate verified work, prove remote main, obtain
+its actual combined result, update public records, and archive before deleting
+only inactive clean owned ancestor-proven candidates. No main integration,
+complete product matrix, final green verdict, archive or deletion is claimed.

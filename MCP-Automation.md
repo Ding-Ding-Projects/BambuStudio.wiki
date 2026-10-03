@@ -245,3 +245,34 @@ pending after successful build/package jobs; its final verdict is unverified.
 圖片含帳戶資料，唔會公開，亦唔代表產品 DPI 已驗證。
 安裝程序自行以 0xFFFFFFFF 退出，串流冇字，原因未明；有上限嘅加密日誌
 診斷正在進行。150% 同較高模式嘅 200% 診斷仍待結果，main 同清理未完成。
+
+## Verified higher-scale provisioning and bounded launcher diagnosis
+
+Preservation source b7520ce380cb5edeb14b57e5b99fd467cef998da includes exact
+receipts for150%/144 DPI at1920x1080 (37096062899) and200%/192 DPI at1600x1200
+(37096376814). Lifecycle13/13 and14/14 passed. Both restored original1024x768,
+100%/96 DPI and terminated their contained processes with no recovery uncertainty.
+Two independent reviewers inspected genuine preselection images; the originals
+contain account identity and remain private. Product rendering is not verified.
+
+Diagnostic37096825183 uses independently bound verifierfb4ceb829 and fixed
+productmd3-v190 to collect an existing launcher trace from child-only isolated
+TEMP/TMP, encrypted and capped at64KiB after verified teardown. It failed with
+LoadLibraryExW(BambuStudio.dll) error1114 after Mesa loaded. Independent
+authentication and source review confirmed the pre-entry-point boundary. The
+failing initializer remains unidentified; bounded from-creation debugger
+observation is being implemented. Evidence is preserved at96c73d458.
+Previous diagnostic37096346917 showed natural exit0xFFFFFFFF, empty streams and
+no profile log folder. No particular loader cause has been established.
+
+Source geometry at192 DPI gives1520x980 outer minimum, while the initial logical
+1200x800 frame requests2400x1600. A bounded actual-minimum observation is being
+implemented; a1200x800 physical client cannot substitute for valid minimum proof.
+Main integration, full rendered matrix and cleanup remain incomplete.
+
+### 廣東話
+
+150%同200%已分別實測144同192 DPI，原有解像度同96 DPI亦已還原。
+兩位審核者核對真實選擇前圖片，原圖含帳戶資料所以唔公開，亦唔當產品證據。
+新診斷只收集獨立暫存目錄嘅加密啟動器線索，原因仍未明。200%最小外框
+係1520x980，下一步量度真實最小框，唔用程式縮細嘅畫面充當驗證。
