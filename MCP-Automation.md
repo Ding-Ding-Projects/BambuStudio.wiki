@@ -1,24 +1,38 @@
 # MCP and command-line automation
 
-## Current verification repair, 2026-10-03
+## Current verification, 2026-10-03 UTC
 
-Integration source9c18092a021133451fe83bfecf58c9543a1d08d9 is preserved on the
-remote integration branch. The const color-lookup declaration and definition are
-repaired without algorithm changes. Combined run37138948887 at68dabac8f16b83065c0e58a05e687a0708f3ecde
-is compiling after protocol/CLI contracts passed; no final verdict exists.
+The two-qualifier const repair is preserved in integration source
+`68dabac8f16b83065c0e58a05e687a0708f3ecde`. Combined run
+[37138948887](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/37138948887)
+is still compiling at the last observation. Its managed automation job passed
+27 of 27 cases; this does not establish native compilation, installation or UI behavior.
+Later verifier source `75770f71f59358514df9d5af42b38402e538116c` has the same
+product C++ source and a separate combined run, `37139881377`, also pending.
 
-Authenticated startup37103711674 verified target identity and both Job memberships,
-then raised during desktop lookup before continuation. Four exact CRLF verifier
-hashes and the restricted log hash matched. Split native observations are now
-reviewed and integrated: changed contracts37139070022 and diagnostic37139071425
-are pending at9c18092a0. No ownership predicate or deadline was weakened.
+At that verifier, hosted contracts `37139896660` passed nine Python cases,
+four invalid-desktop cases, four invalid-executable cases, actual absence and
+persistent lifecycle checks. Four exact CRLF source hashes were independently verified.
+Authenticated diagnostic `37139898854` completed encrypted transport, but its driver
+exited 2. Exact-thread opening, process equality, exit-code observation and handle
+closure passed. `GetThreadDesktop` returned null with immediate native code 0;
+the name query was not reached and no continuation was written. Four source hashes
+and the 6,382-byte restricted log hash independently matched. Debugger stop,
+owned-process cleanup and named-desktop closure were verified.
 
-Latest allowance reading99% remaining; new feature work stays frozen. All nine
-checked-out trees have zero tracked or eligible untracked changes and no stashes.
-No local product execution, physical printing, main integration, archive or deletion.
-Main remainsce883543177ef7df46fa5b798dcc5c7f3d2f8020. Installed flows and rendered
-acceptance still require an exact matching package and genuine evidence.
+`STILL_ACTIVE` is contextual exit-code evidence at the initial debugger break,
+not unconditional liveness proof. No failing initializer has been identified.
+Further diagnosis of historical package `md3-v190` is held. The next runtime step
+requires the current candidate's matching package and immutable release tag.
 
+All product compilation, checks, packaging, installation, slicing and UI execution
+remain on hosted Windows runners. New feature work is frozen. No physical printing
+or transfer is included. Installed vocabulary, menus, animation, combined actions,
+cancellation and the complete measured display matrix remain unverified.
+`main` remains `ce883543177ef7df46fa5b798dcc5c7f3d2f8020`. No final green-main
+result, archive or deletion is claimed. Earlier sections below are historical.
+
+Source evidence update: [`5193f9706`](https://github.com/Ding-Ding-Projects/BambuStudio/commit/5193f9706fb5d35756b26e568b743fa544f65b71).
 
 ## Verified priority update, 2026-10-03 UTC
 
