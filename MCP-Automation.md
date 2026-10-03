@@ -70,3 +70,27 @@ MCP 基線已有 27 項檢查通過同安裝包；安裝驗證成功後，互動
 修正已加入合併候選版本。合併版本嘅指定原生檢查全部通過，但唔代表畫面或打印機
 已驗證。顯示探索首次搵唔到唯一頂層設定視窗，程序退出已核實，冇改顯示設定。
 高 DPI、選單、詞彙、取消操作真實畫面同 main 最終結果仍待驗證，未刪除任何工作。
+## Display-scale verification status, 2026-10-03 UTC
+
+Source `c685f7410cfa141fefabab5dd2e337277e78cf99` preserves the reviewed
+selection-stage diagnostics on `feature/ui-integration`.
+[Run 37087664020](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/37087664020)
+passed all five process-lifecycle cases in 9918 ms. Its three scale attempts
+returned unavailable, while each verified termination and restoration to the
+original 100% selection at 96 Settings DPI. No higher scale was established.
+
+[Diagnostic run 37088002537](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/37088002537)
+separates input, observed combo expansion, option matching and DPI convergence.
+Its terminal provisioning result is pending. Public receipts contain fixed
+stages and bounded numeric or boolean observations, not native labels or paths.
+The lifecycle job has passed; this does not establish successful scaling.
+
+Native execution under the selected scale needs an additional reviewed hook.
+Installation and bootstrap remain outside the display mutation, and runtime
+must independently measure application-window DPI and prove owned teardown.
+Genuine encrypted screenshots remain pending. Remote main is still
+`ce883543177ef7df46fa5b798dcc5c7f3d2f8020`; no cleanup deletion has occurred.
+
+五項程序生命週期檢查全部通過，但三個縮放比例仍然未能驗證。
+還原至 100%／96 DPI 已確認；還原成功唔等於新比例成功。
+新診斷會分清輸入、選單展開、選項配對同 DPI 收斂，程式畫面證據仍然待驗證。
