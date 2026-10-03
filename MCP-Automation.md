@@ -295,3 +295,18 @@ is queued at fe20b5637. Malformed/schema preservation and actual original getter
 observations passed two independent source reviews; compilation, live controls
 and the 28 genuine captures remain pending. No physical printing or transfer
 is authorized. No main acceptance, final matrix, archive or deletion is claimed.
+
+### Subsequent exact results
+
+Vocabulary run 37098551711 passed all nine cases in 0.656 seconds at fe20b5637,
+including the deliberate removed-comparison regression. Product execution and
+painted wording remain unverified. Source receipt: `hosted-vocabulary-contract-37098551711.json`.
+
+Startup run 37098366121 failed because desktop closure could not be verified,
+although worker-tree termination was verified. Evidence was withheld. The
+wrapper's nonzero-exit requirement contradicted the pinned CLI's JSON response
+semantics, and separate one-shot processes could not retain one desktop handle.
+A bounded persistent MCP holder is under implementation and independent review.
+No loader output was accepted, and the product initializer remains unidentified.
+Source receipt: `hosted-startup-creation-37098366121.json`. Both records and the
+continuation are preserved at `ad5a76a361573462f4aeccfd3e90bd3f10aca81b`.
