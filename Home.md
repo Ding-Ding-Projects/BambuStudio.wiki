@@ -1,11 +1,10 @@
 # Bambu Studio MD3
 
-## MCP automation, implementation in progress
+## Current delivery, 5 October 2026
 
-See [[MCP and command-line automation|MCP-Automation]] for the current
-transport, native control and verification boundaries. This feature is not yet
-verified or integrated into the default branch. Earlier entries below retain
-their original historical context.
+MCP/CLI and the bounded desktop repairs are integrated in source main. Candidate `600b38a7d1955c694433a8f1b8c5aa39e35d36bc` completed production catalogue generation (7,991 entries) and offline documentation bundling; native GUI compile is ongoing. Release `md3-v228` and package `2.8.4814` remain pending. See [[the delivery record|Delivery-2026-10-05]] and [[the continuation|CLOSEOUT_PROMPT]] for receipts, the inherited failed type-stage attempt and deliberately skipped runtime/screenshots.
+
+粵語：MCP/CLI 同限定桌面修正已整合入 source main。7,991 條目錄同離線文件打包完成，原生介面仲編譯緊；發佈同套件未有證據。詳細版本、失敗嘅類型步驟同未做嘅執行/截圖，請睇交付記錄。舊日期條目保留做歷史。
 
 This fork's maintained delivery target is the native Windows build of Bambu Studio with its UI
 rebuilt on Material Design 3. The production wxWidgets/C++ application consumes a single vendored
@@ -16,10 +15,14 @@ Upstream cross-platform releases remain available from
 fork's release gate.
 
 The in-repository docs are canonical; this wiki is a distilled overview. Start at the
-[documentation index](https://github.com/Ding-Ding-Projects/BambuStudio/tree/master/docs),
-[README](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/README.md),
-[ROADMAP](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/ROADMAP.md), and
-[HANDOFF](https://github.com/Ding-Ding-Projects/BambuStudio/blob/master/HANDOFF.md).
+[documentation index](https://github.com/Ding-Ding-Projects/BambuStudio/tree/main/docs),
+[README](https://github.com/Ding-Ding-Projects/BambuStudio/blob/main/README.md),
+[ROADMAP](https://github.com/Ding-Ding-Projects/BambuStudio/blob/main/ROADMAP.md), and
+[HANDOFF](https://github.com/Ding-Ding-Projects/BambuStudio/blob/main/HANDOFF.md).
+
+## Historical dated records
+
+The dated entries below retain their original release and acceptance context; their older installer/process descriptions are not the current delivery policy.
 
 ## The Pages site is now a tabbed application (2026-07-28)
 

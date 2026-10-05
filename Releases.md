@@ -1,5 +1,17 @@
 # Releases
 
+## Current delivery, 5 October 2026
+
+Candidate `600b38a7d1955c694433a8f1b8c5aa39e35d36bc` has completed production Cantonese catalogue generation (7,991 entries) and offline docs bundling. Native GUI compilation remains ongoing. Intended non-draft release `md3-v228` and unsigned Squirrel package `2.8.4814` remain pending source-target and downloadable-asset proof. No new release success or runtime acceptance is claimed. The inherited DeviceWeb type stage attempted once and failed before bundling; no verification suite was deliberately launched and no passing type-check, installer-execution or screenshot result exists for this pass.
+
+The delivery uses the existing unsigned Squirrel format, not the historical NSIS process below. Source documents are on `main`: [handoff](https://github.com/Ding-Ding-Projects/BambuStudio/blob/main/HANDOFF.md), [release category](https://github.com/Ding-Ding-Projects/BambuStudio/blob/main/docs/features/releases/README.md) and [package version](https://github.com/Ding-Ding-Projects/BambuStudio/blob/main/docs/integration/delivery-package-version.md). See [[exact source receipts and limits|Delivery-2026-10-05]].
+
+粵語：正式目錄 7,991 條同離線文件打包完成，原生介面仍然編譯緊。`md3-v228` 同 `2.8.4814` 仲等版本同下載附件證據，唔會先報成功。沿用嘅類型步驟試過一次但失敗；冇刻意啟動驗證套件，亦冇安裝操作或截圖。今次用 unsigned Squirrel，下面 NSIS 同舊發佈流程只係歷史。
+
+## Historical release and process records
+
+The following records retain their original dates, source revisions and release policies. Statements such as latest, current master and acceptance gates below describe that historical period, not the current delivery pass.
+
 > [!NOTE]
 > **Verified release, 2026-09-26:** The repository's `main` branch contains the
 > Preferences tab API repair, Command Palette syntax repair, and preset export
