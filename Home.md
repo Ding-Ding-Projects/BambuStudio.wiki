@@ -1,12 +1,12 @@
 # Bambu Studio MD3
 
-## Integrated source and hosted verification, 6 October 2026
+## Integrated source and verified backup consolidation, 6 October 2026
 
-All reviewed local source continuations are integrated. Main `3cef4c7f403f5ae7ddf82391b42a98f041e72635` is remotely verified and its [triggered workflow passed](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/37539781353). The previous source integration's website deployment also passed. Only the primary working directory remains registered. Two unregistered directory remnants and lossless backup compaction remain outstanding.
+All reviewed local source continuations are integrated in main. Only the primary working directory remains registered. The verified backup replacement preserves all 425,743 original file states in 643,453,708 bytes; the three superseded archives were removed after independent restoration proof, reducing archive-folder storage by 8,375,087,274 bytes (92.87%). Cloud quota propagation was not measured.
 
-Read [[the exact closeout record|Closeout-2026-10-06]] and [issue 60](https://github.com/Ding-Ding-Projects/BambuStudio/issues/60) for unfinished native and website acceptance. The latest root native build stopped before bootstrap because administrator approval was unavailable. Green hosted status does not claim native build, runtime, installer or release acceptance.
+Read [[the exact closeout record|Closeout-2026-10-06]] and [issue 60](https://github.com/Ding-Ding-Projects/BambuStudio/issues/60) for unfinished acceptance, workflow evidence and the two retained directory remnants. The source handoff is pushed at `2f66e245a116f515ba8022db45a74e7d63bb58a8`. No native build, runtime, installer-execution or release acceptance is inferred from hosted workflow status.
 
-粵語：已檢視本機來源全部整合，已推送版本嘅工作流程通過；只剩主工作目錄登記。原生驗收、兩個目錄殘留同備份壓縮仍需跟進，唔會將綠色工作流程當成產品全部驗收。
+粵語：來源已整合，只剩主工作目錄登記。425,743 個原始檔案狀態全部保留；替代備份同還原證據驗證後，三個舊備份已移除，目錄儲存量減少 92.87%。兩個目錄殘留及產品驗收限制由第 60 號議題繼續跟進。
 
 ## Historical delivery observation, 5 October 2026
 
