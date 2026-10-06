@@ -1,10 +1,12 @@
 # Bambu Studio MD3
 
-## Preservation and cleanup, 6 October 2026
+## Integrated source and hosted verification, 6 October 2026
 
-The [verified preservation report](https://github.com/Ding-Ding-Projects/BambuStudio/blob/main/docs/integration/closeout-20261006.md) records nineteen preserved source continuations, two verified private archives and committed-content recovery in a damaged directory. Eligible cleanup removed 21 local branches, 17 remote branches and nine directories. Protected and unfinished work remains. See [[the closeout record|Closeout-2026-10-06]]. This is not product acceptance or a new release.
+All reviewed local source continuations are integrated. Main `3cef4c7f403f5ae7ddf82391b42a98f041e72635` is remotely verified and its [triggered workflow passed](https://github.com/Ding-Ding-Projects/BambuStudio/actions/runs/37539781353). The previous source integration's website deployment also passed. Only the primary working directory remains registered. Two unregistered directory remnants and lossless backup compaction remain outstanding.
 
-粵語：來源保存及合資格清理已完成；未完成產品工作及受保護狀態繼續保留，唔代表產品驗收或新發佈。
+Read [[the exact closeout record|Closeout-2026-10-06]] and [issue 60](https://github.com/Ding-Ding-Projects/BambuStudio/issues/60) for unfinished native and website acceptance. The latest root native build stopped before bootstrap because administrator approval was unavailable. Green hosted status does not claim native build, runtime, installer or release acceptance.
+
+粵語：已檢視本機來源全部整合，已推送版本嘅工作流程通過；只剩主工作目錄登記。原生驗收、兩個目錄殘留同備份壓縮仍需跟進，唔會將綠色工作流程當成產品全部驗收。
 
 ## Historical delivery observation, 5 October 2026
 
