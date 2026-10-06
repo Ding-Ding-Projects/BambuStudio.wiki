@@ -1,6 +1,12 @@
 # Bambu Studio MD3
 
-## Current delivery, 5 October 2026
+## Preservation and cleanup, 6 October 2026
+
+The [verified preservation report](https://github.com/Ding-Ding-Projects/BambuStudio/blob/main/docs/integration/closeout-20261006.md) records eighteen preserved source branches, two validated private archives, and committed-content recovery in a damaged directory. Workflow authorization and cleanup remain pending. See [[the closeout record|Closeout-2026-10-06]]. This is not product acceptance or a new release.
+
+粵語：十八個來源分支已保存，兩份私人備份已核實，損壞目錄已還原已提交內容。流程權限同清理仍待完成，唔代表產品驗收或新發佈。
+
+## Historical delivery observation, 5 October 2026
 
 MCP/CLI and the bounded desktop repairs are integrated in source main. Candidate `600b38a7d1955c694433a8f1b8c5aa39e35d36bc` completed production catalogue generation (7,991 entries) and offline documentation bundling; native GUI compile is ongoing. Release `md3-v228` and package `2.8.4814` remain pending. See [[the delivery record|Delivery-2026-10-05]] and [[the continuation|CLOSEOUT_PROMPT]] for receipts, the inherited failed type-stage attempt and deliberately skipped runtime/screenshots.
 
