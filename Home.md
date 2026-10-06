@@ -162,3 +162,9 @@ train, the immutable-release gate, the `TOKEN_GITHUB` publish path, and the manu
 
 Historical validation evidence from the pre-register phase (2026-07-20) is preserved on
 [[Windows MD3 Rewrite|Windows-MD3-Rewrite]].
+
+## Expanded directory request pending
+
+After the original cleanup completed, the requested outcome expanded to leaving only the primary main working directory. Eighteen unfinished continuations remain committed, remotely preserved and archived. The pending choice is whether to retain their source branches while retiring backed-up directories, or complete and verify the features before integration. No further removal occurred. Source continuation: d547f15ab4fb16d5dfa305948f172be6b6264316.
+
+粵語：原有安全清理完成後，要求擴大至只保留主目錄。十八份未完成功能已提交、推送及備份；下一步處理方式仍待決定，未再刪除目錄。
