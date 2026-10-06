@@ -2,9 +2,9 @@
 
 ## Preservation and cleanup, 6 October 2026
 
-The [verified preservation report](https://github.com/Ding-Ding-Projects/BambuStudio/blob/main/docs/integration/closeout-20261006.md) records eighteen preserved source branches, two validated private archives, and committed-content recovery in a damaged directory. Workflow authorization and cleanup remain pending. See [[the closeout record|Closeout-2026-10-06]]. This is not product acceptance or a new release.
+The [verified preservation report](https://github.com/Ding-Ding-Projects/BambuStudio/blob/main/docs/integration/closeout-20261006.md) records nineteen preserved source continuations, two verified private archives and committed-content recovery in a damaged directory. Eligible cleanup removed 21 local branches, 17 remote branches and nine directories. Protected and unfinished work remains. See [[the closeout record|Closeout-2026-10-06]]. This is not product acceptance or a new release.
 
-粵語：十八個來源分支已保存，兩份私人備份已核實，損壞目錄已還原已提交內容。流程權限同清理仍待完成，唔代表產品驗收或新發佈。
+粵語：來源保存及合資格清理已完成；未完成產品工作及受保護狀態繼續保留，唔代表產品驗收或新發佈。
 
 ## Historical delivery observation, 5 October 2026
 

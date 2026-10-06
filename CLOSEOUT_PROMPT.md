@@ -1,7 +1,7 @@
-# Wiki continuation, 6 October 2026
+# Wiki closeout, 6 October 2026
 
-This wiki mirrors the preservation report from source main 92427153b1da00287fb4944c126168617dab622a. The wiki uses its existing platform branch, master; source integration remains on main. Eighteen source branches and two archives are verified. Workflow authorization and cleanup are pending. No product acceptance or release is claimed.
+This wiki mirrors source main 1cf1ad547213c1ff896f1c625e7748b45aec8503. The scoped preservation and eligible cleanup pass is complete: nineteen source continuations preserved, 21 local branches, 17 remote branches and nine directories removed after verified backups and ancestry checks. Eighteen unfinished source continuations and protected state remain. No new product acceptance or release is claimed.
 
-Next: follow the [canonical source continuation](https://github.com/Ding-Ding-Projects/BambuStudio/blob/main/CLOSEOUT_PROMPT.md), then refresh this mirror after the scoped cleanup reaches its actual outcome.
+The wiki retains its existing platform branch master. Follow the [source continuation](https://github.com/Ding-Ding-Projects/BambuStudio/blob/main/CLOSEOUT_PROMPT.md) for future product work.
 
-粵語：此維基只鏡像來源保存記錄。流程權限及清理仍待完成，未聲稱產品驗收或發佈。下一步跟隨來源延續記錄，再更新實際結果。
+粵語：維基已鏡像完成嘅來源保存及合資格清理記錄，未完成功能仍按未完成處理。
