@@ -1,5 +1,10 @@
 # Bambu Studio MD3
 
+## Installer repair, 9 October 2026
+
+Read [[Installer directory isolation|Installer-Directory-Isolation]] for the verified md3-v234 machine migration, recurrence regression, main source proof and pending automatic build.
+
+
 ## Integrated source and verified backup consolidation, 6 October 2026
 
 All reviewed local source continuations are integrated in main. Only the primary working directory remains registered. The verified backup replacement preserves all 425,743 original file states in 643,453,708 bytes; the three superseded archives were removed after independent restoration proof, reducing archive-folder storage by 8,375,087,274 bytes (92.87%). Cloud quota propagation was not measured.
