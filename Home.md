@@ -1,5 +1,7 @@
 # Bambu Studio MD3
 
+[[Print melody catalog|Print-Melody-Catalog]] lists 95 tunes by print stage and shows how to apply or customize a season.
+
 ## Installer repair, 9 October 2026
 
 Read [[Installer directory isolation|Installer-Directory-Isolation]] for the verified md3-v234 machine migration, recurrence regression, main source proof and pending automatic build.
