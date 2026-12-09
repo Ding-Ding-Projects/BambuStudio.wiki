@@ -1,6 +1,6 @@
 # Bambu Studio MD3
 
-[[Print melody catalog|Print-Melody-Catalog]] lists 95 tunes by print stage and shows how to apply or customize a season.
+[[Print melody catalog|Print-Melody-Catalog]] lists 283 tunes across 18 print stages and shows how to apply or customize a season.
 
 ## Installer repair, 9 October 2026
 
